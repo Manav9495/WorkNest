@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Installed design skills live in ./skills (apple-design, astryx, hallmark,
+  // hairline-adopt, hairline-create, unslop, and the nine 21st-* skills).
+  // Load any of them by mentioning @<id> in a prompt, e.g. @hallmark.
+  "skills": ["./skills"],
+  "mcp": {
+    "servers": {
+      // 21st MCP (formerly Magic MCP) — remote server from 21st-dev/magic-mcp.
+      // First use opens a 21st.dev OAuth sign-in: run /mcps, select "21st", sign in.
+      "21st": {
+        "type": "remote",
+        "url": "https://21st.dev/api/mcp"
+      }
+    }
+  }
+}

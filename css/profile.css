@@ -1,0 +1,46 @@
+/* WorkNest profile page: login form, member card, booking stats and booking cards.
+   Colours and fonts come from the tokens in style.css. */
+.profile-wrap{padding:2.2rem 0 1rem}
+.login-card{max-width:480px;margin:2rem auto;background:var(--snow);border:1px solid var(--line);border-radius:26px;padding:2rem;box-shadow:var(--shadow-sm)}
+.login-card[hidden]{display:none}
+.login-icon{width:64px;height:64px;border-radius:50%;background:var(--sage);color:var(--teal);display:grid;place-items:center;margin-bottom:1rem}
+.login-icon svg{width:30px;height:30px}
+.login-card h1{font-size:1.8rem;font-weight:600;margin-bottom:.5rem}
+.login-form{display:flex;flex-direction:column;gap:.9rem;margin-top:1.3rem}
+.login-form label{font-size:.8rem;font-weight:800;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
+.login-form input{font:inherit;font-size:.95rem;font-weight:600;color:var(--ink);background:var(--sage);border-radius:14px;padding:.8rem 1rem;width:100%}
+.login-form input:focus{outline:2px solid var(--teal);outline-offset:1px;background:var(--snow)}
+.login-note{font-size:.8rem;color:var(--muted);text-align:center;margin-top:.9rem}
+
+#profileMain[hidden]{display:none}
+.profile-card{display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap;background:var(--snow);border:1px solid var(--line);border-radius:26px;padding:1.6rem;box-shadow:var(--shadow-sm)}
+.profile-avatar{width:72px;height:72px;flex:none;border-radius:50%;background:var(--pine);color:var(--amber);font-family:var(--font-display);font-size:1.8rem;font-weight:700;display:grid;place-items:center}
+.profile-id{flex:1;min-width:200px}
+.profile-id h1{font-size:1.8rem;font-weight:600}
+.profile-id p{color:var(--muted);font-weight:600;font-size:.9rem}
+.profile-id small{display:block;color:var(--teal);font-weight:800;font-size:.8rem;margin-top:.25rem}
+#logoutBtn{border:1.5px solid var(--line-strong)}
+
+.profile-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;margin-top:1.2rem}
+.profile-stats>div{background:var(--snow);border:1px solid var(--line);border-radius:20px;padding:1.1rem;text-align:center}
+.profile-stats strong{display:block;font-family:var(--font-display);font-size:1.6rem;color:var(--pine);font-variant-numeric:tabular-nums}
+.profile-stats small{color:var(--muted);font-weight:700;font-size:.78rem;font-variant-numeric:tabular-nums}
+
+.profile-bookings-title{margin-top:2.4rem}
+.booking-item{background:var(--snow);border:1px solid var(--line);border-radius:24px;padding:1.4rem;margin-bottom:1rem;box-shadow:var(--shadow-sm)}
+.booking-item-head{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap}
+.booking-item-head h3{font-size:1.3rem;font-weight:600}
+.booking-item-head p{color:var(--muted);font-weight:600;font-size:.88rem;margin-top:.15rem}
+.booking-meta{margin-top:1rem}
+.booking-item-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+
+.bookings-empty{text-align:center;background:var(--snow);border:1.5px dashed var(--line-strong);border-radius:26px;padding:2.4rem 1.6rem;margin-top:1.2rem}
+.bookings-empty .login-icon{margin-inline:auto}
+.bookings-empty h3{font-size:1.3rem;font-weight:600;margin-bottom:.5rem}
+.bookings-empty p{color:var(--muted);max-width:420px;margin:0 auto 1.3rem;font-size:.92rem}
+
+@media(max-width:680px){
+  .login-card{padding:1.4rem;border-radius:22px}
+  .profile-stats strong{font-size:1.3rem}
+  .profile-card{padding:1.3rem}
+}

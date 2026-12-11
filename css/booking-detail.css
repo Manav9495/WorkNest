@@ -1,0 +1,39 @@
+/* Booking detail page: status hero card, details/billing panels, location map and actions.
+   Colours and fonts come from the tokens in style.css. */
+.bd-wrap{padding:2rem 0 1rem}
+.bd-status-card{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap;background:var(--pine);color:var(--snow);border-radius:26px;padding:1.8rem;box-shadow:var(--shadow-sm)}
+.bd-check{width:64px;height:64px;flex:none;border-radius:50%;background:var(--teal);color:var(--snow);display:grid;place-items:center}
+.bd-check svg{width:30px;height:30px}
+.bd-status-txt{flex:1;min-width:220px}
+.bd-status-txt h1{font-size:1.8rem;font-variant-numeric:tabular-nums}
+.bd-status-txt p{color:color-mix(in srgb,var(--snow) 72%,transparent);font-weight:600;font-size:.9rem;margin-top:.25rem;font-variant-numeric:tabular-nums}
+.bd-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:1.4rem;align-items:start;margin-top:1.4rem}
+.bd-panel{margin-top:0}
+.bd-panel + .bd-panel{margin-top:1.4rem}
+.bd-rows{margin-top:.2rem}
+.bd-sub{font-size:1.05rem;font-weight:800;margin:1.3rem 0 .4rem}
+.bd-addons{list-style:none}
+.bd-addons li{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;border-bottom:1px dashed var(--line);font-weight:600;font-size:.92rem}
+.bd-addons li strong{font-variant-numeric:tabular-nums}
+.bd-amount-row{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;font-size:.92rem;color:var(--muted);font-weight:600}
+.bd-amount-row strong{color:var(--ink);font-variant-numeric:tabular-nums}
+.bd-total-row{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;border-top:1.5px solid var(--line-strong);margin-top:.5rem;padding-top:.9rem;font-weight:700;color:var(--muted)}
+.bd-total-row strong{font-family:var(--font-display);font-size:1.5rem;color:var(--teal);font-variant-numeric:tabular-nums}
+.bd-note{font-size:.82rem;color:var(--muted);margin-top:.7rem}
+.bd-map iframe{height:300px}
+.bd-actions{display:flex;flex-direction:column;gap:.7rem}
+.bd-print-btn{border:1.5px solid var(--line-strong)}
+.bd-empty{text-align:center;background:var(--snow);border:1.5px dashed var(--line-strong);border-radius:26px;padding:2.6rem 1.6rem;margin-top:1.4rem}
+.bd-empty-icon{width:64px;height:64px;margin:0 auto 1rem;border-radius:18px;background:var(--sage);color:var(--teal);display:grid;place-items:center}
+.bd-empty-icon svg{width:28px;height:28px}
+.bd-empty h1{font-size:1.6rem;margin-bottom:.5rem}
+.bd-empty p{color:var(--muted);max-width:440px;margin:0 auto 1.3rem;font-size:.92rem}
+.bd-empty[hidden],#bdGuest[hidden],#bdNotFound[hidden],#bdMain[hidden]{display:none}
+
+@media(max-width:1020px){
+  .bd-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media print{
+  .site-header,.footer-wrap,.toast,.bd-actions,.download-app{display:none !important}
+  body{background:var(--snow)}
+}

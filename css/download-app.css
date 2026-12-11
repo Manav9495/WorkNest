@@ -1,0 +1,65 @@
+/* Shared component: Download App section (injected by js/download-app.js on every page).
+   Standalone full-width band on a faint grid background: copy and store badges left,
+   tilted phone with floating photo cards right. Content capped and centered. */
+.download-app{width:100%;background-color:var(--snow);background-image:linear-gradient(color-mix(in srgb,var(--line) 55%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--line) 55%,transparent) 1px,transparent 1px);background-size:44px 44px;padding:4.5rem 0;overflow:hidden}
+.dl-inner{width:min(1220px,92%);margin-inline:auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:2.5rem;align-items:center}
+.dl-copy{min-width:0}
+.download-app h2{font-size:clamp(2rem,4.2vw,3.1rem);font-weight:600;color:var(--pine);line-height:1.12;max-width:560px}
+.dl-accent{color:var(--teal)}
+.dl-glow{position:relative;z-index:0;white-space:nowrap}
+.dl-glow::before{content:"";position:absolute;inset:14% -3% 2%;background:var(--amber);opacity:.35;filter:blur(18px);border-radius:50%;z-index:-1}
+.dl-text{color:var(--muted);max-width:520px;margin-top:1.1rem;font-size:1rem}
+.dl-stores{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;margin-top:1.6rem}
+.dl-tour-btn{display:inline-flex;align-items:center;background:transparent;color:var(--teal);border:1.5px solid var(--teal-bright);font-weight:800;font-size:.95rem;padding:.85rem 1.4rem;border-radius:14px;transition:background .2s,color .2s;white-space:nowrap}
+.dl-tour-btn:hover{background:var(--sage)}
+.dl-store-btn{display:inline-flex;align-items:center;gap:.75rem;background:var(--pine);color:var(--snow);border-radius:14px;padding:.65rem 1.2rem .65rem 1rem;transition:transform .2s,background .2s}
+.dl-store-btn:hover{background:var(--pine-2);transform:translateY(-2px)}
+.dl-store-btn svg{width:26px;height:26px;flex:none}
+.dl-store-btn small{display:block;font-size:.68rem;font-weight:700;color:color-mix(in srgb,var(--snow) 68%,transparent);line-height:1.2}
+.dl-store-btn strong{display:block;font-size:1.02rem;line-height:1.25}
+.dl-proof-row{display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap;margin-top:1.6rem}
+.dl-qr-card{display:inline-flex;flex-direction:column;align-items:center;gap:.55rem;background:var(--snow);border:1px solid var(--line);border-radius:18px;padding:.9rem;box-shadow:var(--shadow-sm)}
+.dl-qr-card>span{font-size:.78rem;font-weight:800;color:var(--pine)}
+.dl-qr-img{width:104px;height:104px;display:block;border-radius:8px}
+.dl-trusted{font-weight:800;color:var(--pine);font-size:.98rem}
+.dl-proof{display:flex;align-items:center;gap:.6rem;margin-top:.35rem;font-size:.88rem;font-weight:600;color:var(--muted)}
+.dl-proof strong{color:var(--pine)}
+.dl-stars{color:var(--amber);letter-spacing:2px}
+
+.dl-phone-wrap{position:relative;display:flex;justify-content:center;min-width:0}
+.dl-phone{position:relative;width:280px;max-width:84vw;background:var(--pine-deep);border-radius:42px;padding:12px;box-shadow:var(--shadow);transform:rotate(7deg)}
+.dl-screen{background:var(--snow);border-radius:32px;overflow:hidden;padding:1rem .9rem 1.1rem}
+.dl-appbar{display:flex;align-items:center;gap:.5rem;font-weight:800;color:var(--pine);font-size:.92rem;margin-bottom:.8rem}
+.dl-logo-mark{width:28px;height:28px;border-radius:9px;background:var(--pine);display:grid;place-items:center;flex:none}
+.dl-logo-mark svg{width:18px;height:18px}
+.dl-bell{margin-left:auto;width:9px;height:9px;border-radius:50%;background:var(--amber)}
+.dl-app-photo{position:relative;border-radius:16px;overflow:hidden}
+.dl-app-photo img{width:100%;height:320px;object-fit:cover;display:block}
+.dl-app-overlay{position:absolute;inset:0;display:flex;align-items:flex-end;padding:.9rem;background:linear-gradient(to top,color-mix(in srgb,var(--pine-deep) 82%,transparent),transparent 58%)}
+.dl-app-price{display:flex;align-items:baseline;gap:.25rem;width:100%}
+.dl-app-price strong{font-family:var(--font-display);font-size:1.25rem;color:var(--snow);font-variant-numeric:tabular-nums}
+.dl-app-price small{color:color-mix(in srgb,var(--snow) 72%,transparent);font-weight:700;font-size:.75rem;font-variant-numeric:tabular-nums}
+.dl-app-btn{margin-left:auto;background:var(--amber);color:var(--on-amber);font-weight:800;font-size:.78rem;padding:.45rem .8rem;border-radius:999px;white-space:nowrap}
+.dl-app-nav{display:flex;justify-content:space-around;margin-top:1rem;padding-top:.8rem;border-top:1px solid var(--line)}
+.dl-app-nav span{width:22px;height:5px;border-radius:99px;background:var(--line-strong)}
+.dl-app-nav span.on{background:var(--amber)}
+.dl-float-card{position:absolute;z-index:2;width:112px;border-radius:14px;overflow:hidden;border:4px solid var(--snow);box-shadow:var(--shadow-sm);line-height:0}
+.dl-float-card img{width:100%;height:78px;object-fit:cover;display:block}
+.fc1{top:6%;left:2%;transform:rotate(-8deg)}
+.fc2{bottom:10%;right:0;transform:rotate(7deg)}
+
+@media(max-width:1020px){
+  .dl-inner{grid-template-columns:minmax(0,1fr)}
+  .download-app{padding:3.5rem 0}
+  .dl-phone-wrap{order:-1}
+  .dl-text{max-width:560px}
+}
+@media(max-width:680px){
+  .download-app{padding:3rem 0}
+  .dl-phone{width:min(260px,84vw)}
+  .dl-app-photo img{height:290px}
+  .dl-stores{flex-direction:column;align-items:flex-start}
+  .dl-float-card{width:88px}
+  .fc1{left:0}
+  .fc2{right:0}
+}
