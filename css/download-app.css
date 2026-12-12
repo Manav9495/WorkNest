@@ -27,24 +27,11 @@
 .dl-stars{color:var(--amber);letter-spacing:2px}
 
 .dl-phone-wrap{position:relative;display:flex;justify-content:center;min-width:0}
-.dl-phone{position:relative;width:280px;max-width:84vw;background:var(--pine-deep);border-radius:42px;padding:12px;box-shadow:var(--shadow);transform:rotate(7deg)}
-.dl-screen{background:var(--snow);border-radius:32px;overflow:hidden;padding:1rem .9rem 1.1rem}
-.dl-appbar{display:flex;align-items:center;gap:.5rem;font-weight:800;color:var(--pine);font-size:.92rem;margin-bottom:.8rem}
-.dl-logo-mark{width:28px;height:28px;border-radius:9px;background:var(--pine);display:grid;place-items:center;flex:none}
-.dl-logo-mark svg{width:18px;height:18px}
-.dl-bell{margin-left:auto;width:9px;height:9px;border-radius:50%;background:var(--amber)}
-.dl-app-photo{position:relative;border-radius:16px;overflow:hidden}
-.dl-app-photo img{width:100%;height:320px;object-fit:cover;display:block}
-.dl-app-overlay{position:absolute;inset:0;display:flex;align-items:flex-end;padding:.9rem;background:linear-gradient(to top,color-mix(in srgb,var(--pine-deep) 82%,transparent),transparent 58%)}
-.dl-app-price{display:flex;align-items:baseline;gap:.25rem;width:100%}
-.dl-app-price strong{font-family:var(--font-display);font-size:1.25rem;color:var(--snow);font-variant-numeric:tabular-nums}
-.dl-app-price small{color:color-mix(in srgb,var(--snow) 72%,transparent);font-weight:700;font-size:.75rem;font-variant-numeric:tabular-nums}
-.dl-app-btn{margin-left:auto;background:var(--amber);color:var(--on-amber);font-weight:800;font-size:.78rem;padding:.45rem .8rem;border-radius:999px;white-space:nowrap}
-.dl-app-nav{display:flex;justify-content:space-around;margin-top:1rem;padding-top:.8rem;border-top:1px solid var(--line)}
-.dl-app-nav span{width:22px;height:5px;border-radius:99px;background:var(--line-strong)}
-.dl-app-nav span.on{background:var(--amber)}
+.dl-phone{position:relative;width:270px;max-width:84vw;background:var(--pine-deep);border-radius:42px;padding:12px;box-shadow:var(--shadow);transform:rotate(7deg)}
+.dl-screen{background:var(--snow);border-radius:32px;overflow:hidden;aspect-ratio:402/874}
+.dl-screen-img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 .dl-float-card{position:absolute;z-index:2;width:112px;border-radius:14px;overflow:hidden;border:4px solid var(--snow);box-shadow:var(--shadow-sm);line-height:0}
-.dl-float-card img{width:100%;height:78px;object-fit:cover;display:block}
+.dl-float-card img{width:100%;height:78px;object-fit:cover;object-position:center;display:block}
 .fc1{top:6%;left:2%;transform:rotate(-8deg)}
 .fc2{bottom:10%;right:0;transform:rotate(7deg)}
 
@@ -56,8 +43,7 @@
 }
 @media(max-width:680px){
   .download-app{padding:3rem 0}
-  .dl-phone{width:min(260px,84vw)}
-  .dl-app-photo img{height:290px}
+  .dl-phone{width:min(250px,84vw)}
   .dl-stores{flex-direction:column;align-items:flex-start}
   .dl-float-card{width:88px}
   .fc1{left:0}

@@ -14,7 +14,15 @@ A fresh redesign of the reference co-working landing page (structure kept the sa
 
 ![Download app section with phone mockup](docs/screenshots/download-app.png)
 
-![Mobile web app (worknest-app)](docs/screenshots/app.png)
+![Mobile web app (worknest-app) home screen](docs/screenshots/app.png)
+
+![App space-type carousel and spaces picked for you](docs/screenshots/app-spaces.png)
+
+![App Find your space search sheet](docs/screenshots/app-search.png)
+
+![App space detail screen](docs/screenshots/app-detail.png)
+
+![App Nearby spaces map](docs/screenshots/app-nearby.png)
 
 **Highlights:** responsive marketing site with an animated hero slider (headings change per slide, shrink-on-scroll), a Workspaces mega menu, and a live-map trending section · a complete booking flow — search → space detail (gallery lightbox, team-size plans, pass pricing) → date/time/duration popup with custom calendar → add-ons step → locked final checking → payment with both success and decline paths → booking confirmation, profile booking cards and a dedicated booking detail page · demo auth (login/sign-up page, auto-login on payment, profile with stats) · a shared Download App component and a full-width footer with subscribe form and curved coworking photo · an installable mobile web app (PWA) in `../worknest-app/` sharing the same login/bookings data.
 
@@ -107,4 +115,4 @@ python3 -m http.server 8000
 
 Files: `index.html` · `space-detail.html` · `category.html` · `profile.html` · `booking-detail.html` · `auth.html` · `css/style.css` · `css/detail.css` · `css/profile.css` · `css/booking-detail.css` · `css/auth.css` · `css/category.css` · `css/download-app.css` · `js/script.js` · `js/detail.js` · `js/profile.js` · `js/booking-detail.js` · `js/category.js` · `js/auth.js` · `js/download-app.js` · `skills/` (15 installed skills) · `opencode.jsonc` · mobile web app in sibling folder `../worknest-app/`
 
-**Shared Download App component:** `js/download-app.js` injects one identical standalone section into a `<div data-download-app></div>` placeholder after `<main>` on every page (home, detail, profile), styled by `css/download-app.css` — a full-width white band with a faint grid background, “Get the #1 App for Modern Workspaces” heading with a soft amber glow behind the last words, an outlined Book a free tour button beside working App Store and Google Play badges, a real QR code image with trust proof, and a tilted phone mockup (real photo screen, price overlay) flanked by floating photo cards. Assets are cache-busted with `?v=4`. Edit the template in that one JS file to update it everywhere.
+**Shared Download App component:** `js/download-app.js` injects one identical standalone section into a `<div data-download-app></div>` placeholder after `<main>` on every page (home, detail, profile), styled by `css/download-app.css` — a full-width white band with a faint grid background, “Get the #1 App for Modern Workspaces” heading with a soft amber glow behind the last words, an outlined Book a free tour button beside working App Store and Google Play badges, a real QR code image with trust proof, and a tilted phone mockup showing the real app home screen (`docs/screenshots/phone-home.png`) flanked by floating cards cropped from the app's space-type and search-sheet screens (`phone-spaces.png`, `phone-search.png`). Assets are cache-busted with `?v=5`. Edit the template in that one JS file to update it everywhere.
