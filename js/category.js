@@ -1,4 +1,6 @@
-/* WorkNest dedicated category pages (category.html?cat=coworking|clinic|studio|virtual|warehouse).
+/* WorkNest dedicated workspace pages: coworking.html, clinic.html, studio.html,
+   virtual.html, warehouse.html (each sets <body data-category="...">), plus the
+   legacy category.html?cat=coworking|clinic|studio|virtual|warehouse template.
    One template, data-driven per category: hero, spaces in the category, setup types
    (deep-linking into the space detail flow), and highlights. */
 (function () {
@@ -199,7 +201,7 @@
   });
 
   /* ---------- render the dedicated category page ---------- */
-  const catParam = new URLSearchParams(location.search).get("cat") || "coworking";
+  const catParam = document.body.dataset.category || new URLSearchParams(location.search).get("cat") || "coworking";
   const cat = CATEGORIES[catParam] ? catParam : "coworking";
   const info = CATEGORIES[cat];
   const spaces = SPACES.filter((sp) => sp.cats.indexOf(cat) > -1);
