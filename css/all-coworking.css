@@ -1,0 +1,37 @@
+/* All coworking spaces listing (all-coworking-spaces.html): search, city filters, sort, card grid. */
+.ac-wrap{padding:2rem 0 1rem}
+.ac-head{max-width:760px;margin-top:1.2rem}
+.ac-head h1{font-size:clamp(2rem,4.4vw,3rem);color:var(--pine);line-height:1.12}
+.ac-head p{color:var(--muted);margin-top:.7rem;font-size:1rem;line-height:1.6}
+.ac-filters{background:var(--snow);border:1px solid var(--line);border-radius:20px;padding:1.1rem;margin-top:1.6rem;box-shadow:var(--shadow-sm)}
+.ac-filter-row{display:flex;flex-wrap:wrap;gap:.8rem;align-items:flex-end}
+.ac-search{flex:1 1 260px;display:flex;flex-direction:column;gap:.4rem;font-size:.8rem;font-weight:800;color:var(--pine)}
+.ac-search input,.ac-sortwrap select{font:inherit;font-size:.95rem;font-weight:600;color:var(--ink);background:var(--snow);border:1.5px solid var(--line);border-radius:12px;padding:.7rem .9rem;width:100%}
+.ac-search input:focus,.ac-sortwrap select:focus{outline:2px solid var(--teal);outline-offset:1px}
+.ac-sortwrap{display:flex;flex-direction:column;gap:.4rem;font-size:.8rem;font-weight:800;color:var(--pine)}
+.ac-cities{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.ac-chip{padding:.5rem 1rem;border-radius:999px;background:var(--sage);color:var(--pine);font-weight:800;font-size:.85rem;transition:background .2s,color .2s}
+.ac-chip:hover{background:var(--cream)}
+.ac-chip.active{background:var(--pine);color:var(--snow)}
+.ac-count{color:var(--muted);font-weight:700;font-size:.92rem;margin-top:1.4rem;font-variant-numeric:tabular-nums}
+.ac-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.3rem;margin-top:1rem}
+.ac-grid .space-card{display:block}
+.ac-grid .btn{pointer-events:none}
+.ac-empty{background:var(--snow);border:1px dashed var(--line-strong);border-radius:22px;padding:2.2rem;text-align:center;margin-top:1rem}
+.ac-empty h2{color:var(--pine);font-size:1.4rem}
+.ac-empty p{color:var(--muted);margin:.5rem 0 1.2rem}
+.ac-cta{display:flex;justify-content:space-between;align-items:center;gap:1.6rem;flex-wrap:wrap;background:var(--pine);color:var(--snow);border-radius:26px;padding:2rem;margin-top:3rem}
+.ac-cta h2{font-size:1.7rem;color:var(--snow)}
+.ac-cta p{color:color-mix(in srgb,var(--snow) 72%,transparent);margin-top:.4rem;max-width:480px;font-size:.94rem}
+.ac-cta-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.ac-ghost{border:1.5px solid color-mix(in srgb,var(--snow) 40%,transparent);color:var(--snow)}
+.ac-ghost:hover{background:color-mix(in srgb,var(--snow) 14%,transparent)}
+
+@media(max-width:1020px){
+  .ac-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:680px){
+  .ac-grid{grid-template-columns:minmax(0,1fr)}
+  .ac-cta{padding:1.5rem}
+  .ac-filters{padding:.9rem}
+}
