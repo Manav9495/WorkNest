@@ -50,7 +50,7 @@ python3 -m http.server 8000
 
 ## Installed skills (`skills/` folder)
 
-Registered in `opencode.jsonc` via `"skills": ["./skills"]`, so OpenCode discovers them automatically. Load any by mentioning it in a prompt, e.g. `@hallmark redesign` or `@21st-ui-build`.
+Load any skill by mentioning it in a prompt, e.g. `@hallmark redesign` or `@21st-ui-build`.
 
 | Folder in `skills/` | Source repo | What it is | Status |
 |---|---|---|---|
@@ -59,15 +59,14 @@ Registered in `opencode.jsonc` via `"skills": ["./skills"]`, so OpenCode discove
 | `hallmark/` | Nutlope/hallmark | Anti-template design skill with a `sloplint` checker | Installed and run on this site — see audit below |
 | `hairline-adopt/`, `hairline-create/` | lucasmarkes/hairline | Builds isometric line figures that respond to the pointer | Installed (with engine files). Not applied to the page yet: its flow starts by offering concepts for you to pick — give it an SVG or an object + gesture to begin |
 | `unslop/` | heydamir/unslop | Removes AI-slop tells from UI (CC BY 4.0, credit kept in the skill) | Installed; audit pass applied (see below) |
-| `21st-ai/`, `21st-cli-use/`, `21st-design-sync/`, `21st-registry/`, `21st-ui-build/`, `21st-ui-explore/`, `21st-ui-reference/`, `21st-ui-review/`, `21st-video/` | 21st-dev/magic-mcp | Nine skills for the 21st.dev component platform | Skills installed; CLI works via `npx -y @21st-dev/cli`; MCP server registered (needs sign-in, see below) |
+| `21st-ai/`, `21st-cli-use/`, `21st-design-sync/`, `21st-registry/`, `21st-ui-build/`, `21st-ui-explore/`, `21st-ui-reference/`, `21st-ui-review/`, `21st-video/` | 21st-dev/magic-mcp | Nine skills for the 21st.dev component platform | Skills installed; CLI works via `npx -y @21st-dev/cli` |
 
 Only each skill's own folder was copied (about 10 MB total) — not the full Astryx monorepo (704 MB) or Hallmark's site/eval folders.
 
 ### Astryx CLI
 Installed with `npm i -g --prefix ~/.local @astryxdesign/cli` because the default global prefix is not writable on this machine. It lives at `~/.local/bin/astryx` (version 0.7.22, verified with `astryx search "button"`). If `astryx` is not found in a new shell, make sure `~/.local/bin` is on your `PATH`.
 
-### 21st MCP (formerly Magic MCP)
-`opencode.jsonc` registers the remote server `21st` at `https://21st.dev/api/mcp`. On first use, run `/mcps` in OpenCode, select **21st**, and sign in with your 21st.dev account (OAuth). No API key is stored in the project.
+New skills and updates are added to `skills/` first, then synced into the main rule book, [manavportfoliio.in-rull-book](https://github.com/Manav9495/manavportfoliio.in-rull-book).
 
 ## Skill audit applied to this site
 
@@ -117,6 +116,6 @@ python3 -m http.server 8000
 
 **Individual workspace pages:** `coworking.html` · `clinic.html` · `studio.html` · `virtual.html` · `warehouse.html` — one dedicated page per workspace type (own title/meta/OG tags and hero), all rendering the shared category template via `js/category.js` (`<body data-category="…">`). The mega menu, mobile menu and home “View dedicated page” links point to these files; the legacy `category.html?cat=coworking|clinic|studio|virtual|warehouse` URLs still work. **`all-coworking-spaces.html`** is the full coworking directory: every location offering coworking in one searchable/filterable/sortable grid (search by neighbourhood, city chips, price/rating sort), linked from the Coworking page’s spaces section.
 
-Files: `index.html` · `space-detail.html` · `coworking.html` · `clinic.html` · `studio.html` · `virtual.html` · `warehouse.html` · `all-coworking-spaces.html` · `category.html` (legacy `?cat=` template) · `profile.html` · `booking-detail.html` · `auth.html` · `css/style.css` · `css/detail.css` · `css/profile.css` · `css/booking-detail.css` · `css/auth.css` · `css/category.css` · `css/download-app.css` · `js/script.js` · `js/detail.js` · `js/profile.js` · `js/booking-detail.js` · `js/category.js` · `js/auth.js` · `js/download-app.js` · `skills/` (15 installed skills) · `opencode.jsonc` · mobile web app in sibling folder `../worknest-app/`
+Files: `index.html` · `space-detail.html` · `coworking.html` · `clinic.html` · `studio.html` · `virtual.html` · `warehouse.html` · `all-coworking-spaces.html` · `category.html` (legacy `?cat=` template) · `profile.html` · `booking-detail.html` · `auth.html` · `css/style.css` · `css/detail.css` · `css/profile.css` · `css/booking-detail.css` · `css/auth.css` · `css/category.css` · `css/download-app.css` · `js/script.js` · `js/detail.js` · `js/profile.js` · `js/booking-detail.js` · `js/category.js` · `js/auth.js` · `js/download-app.js` · `skills/` (15 installed skills) · mobile web app in sibling folder `../worknest-app/`
 
 **Shared Download App component:** `js/download-app.js` injects one identical standalone section into a `<div data-download-app></div>` placeholder after `<main>` on every page (home, detail, profile), styled by `css/download-app.css` — a full-width white band with a faint grid background, “Get the #1 App for Modern Workspaces” heading with a soft amber glow behind the last words, an outlined Book a free tour button beside working App Store and Google Play badges, a real QR code image with trust proof, and a tilted phone mockup showing the real app home screen (`docs/screenshots/phone-home.png`) flanked by floating cards cropped from the app's space-type and search-sheet screens (`phone-spaces.png`, `phone-search.png`). Assets are cache-busted with `?v=5`. Edit the template in that one JS file to update it everywhere.
