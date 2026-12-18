@@ -2,6 +2,8 @@
 
 > **Property of [manavportfolio.in](https://manavportfolio.in)** · Designed and built by Manav Tyagi.
 
+> **Skills:** managed from the central book `manavportfoliio.in-rull-book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
+
 A fresh redesign of the reference co-working landing page (structure kept the same, brand + design fully new — **WorkNest** instead of Bollco), polished with the installed design skills below.
 
 ## Portfolio screenshots
