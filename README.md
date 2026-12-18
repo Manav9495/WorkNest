@@ -2,7 +2,7 @@
 
 > **Property of [manavportfolio.in](https://manavportfolio.in)** · Designed and built by Manav Tyagi.
 
-> **Skills:** managed from the central book `manavportfoliio.in-rull-book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
+> **Skills:** managed from the central book `Manav-Design-Rull-Book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
 
 A fresh redesign of the reference co-working landing page (structure kept the same, brand + design fully new — **WorkNest** instead of Bollco), polished with the installed design skills below.
 
@@ -68,7 +68,7 @@ Only each skill's own folder was copied (about 10 MB total) — not the full Ast
 ### Astryx CLI
 Installed with `npm i -g --prefix ~/.local @astryxdesign/cli` because the default global prefix is not writable on this machine. It lives at `~/.local/bin/astryx` (version 0.7.22, verified with `astryx search "button"`). If `astryx` is not found in a new shell, make sure `~/.local/bin` is on your `PATH`.
 
-New skills and updates are added to `skills/` first, then synced into the main rule book, [manavportfoliio.in-rull-book](https://github.com/Manav9495/manavportfoliio.in-rull-book).
+New skills and updates are added to `skills/` first, then synced into the main rule book, [Manav-Design-Rull-Book](https://github.com/Manav9495/Manav-Design-Rull-Book).
 
 ## Skill audit applied to this site
 
