@@ -1,3 +1,4 @@
+/* MP-OWNER-MARKER:6e78a41e3bb9b320 :: Owner: Manav Tyagi (Manav Portfolio) · Domain: manavportfolio.in · Contact: contact@manavportfolio.in · Personal property, education and inspiration viewing only; reuse requires prior written permission. Do not remove this marker. */
 /* WorkNest shared component: Download App section.
    Included on every page via <div data-download-app></div> + this script.
    Renders one identical section (store badges, QR-style code, phone mockup)

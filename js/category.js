@@ -1,3 +1,4 @@
+/* MP-OWNER-MARKER:6e78a41e3bb9b320 :: Owner: Manav Tyagi (Manav Portfolio) · Domain: manavportfolio.in · Contact: contact@manavportfolio.in · Personal property, education and inspiration viewing only; reuse requires prior written permission. Do not remove this marker. */
 /* WorkNest dedicated workspace pages: coworking.html, clinic.html, studio.html,
    virtual.html, warehouse.html (each sets <body data-category="...">), plus the
    legacy category.html?cat=coworking|clinic|studio|virtual|warehouse template.

@@ -1,3 +1,4 @@
+<!-- MP-OWNER-MARKER:6e78a41e3bb9b320 :: Owner: Manav Tyagi (Manav Portfolio) · Domain: manavportfolio.in · Contact: contact@manavportfolio.in · Personal property, education and inspiration viewing only; reuse requires prior written permission. Do not remove this marker. -->
 # WorkNest
 
 > **Property of [manavportfolio.in](https://manavportfolio.in)** · Designed and built by Manav Tyagi.
@@ -121,3 +122,20 @@ python3 -m http.server 8000
 Files: `index.html` · `space-detail.html` · `coworking.html` · `clinic.html` · `studio.html` · `virtual.html` · `warehouse.html` · `all-coworking-spaces.html` · `category.html` (legacy `?cat=` template) · `profile.html` · `booking-detail.html` · `auth.html` · `css/style.css` · `css/detail.css` · `css/profile.css` · `css/booking-detail.css` · `css/auth.css` · `css/category.css` · `css/download-app.css` · `js/script.js` · `js/detail.js` · `js/profile.js` · `js/booking-detail.js` · `js/category.js` · `js/auth.js` · `js/download-app.js` · `skills/` (15 installed skills) · mobile web app in sibling folder `../worknest-app/`
 
 **Shared Download App component:** `js/download-app.js` injects one identical standalone section into a `<div data-download-app></div>` placeholder after `<main>` on every page (home, detail, profile), styled by `css/download-app.css` — a full-width white band with a faint grid background, “Get the #1 App for Modern Workspaces” heading with a soft amber glow behind the last words, an outlined Book a free tour button beside working App Store and Google Play badges, a real QR code image with trust proof, and a tilted phone mockup showing the real app home screen (`docs/screenshots/phone-home.png`) flanked by floating cards cropped from the app's space-type and search-sheet screens (`phone-spaces.png`, `phone-search.png`). Assets are cache-busted with `?v=5`. Edit the template in that one JS file to update it everywhere.
+
+## Licences
+
+This repository is governed by the licence in the root [`LICENSE`](LICENSE) file
+(PolyForm Noncommercial). The other licence texts are kept in the [`licences/`](licences)
+directory for reference and apply only to the asset types listed for them — they do
+not all govern the same files at the same time.
+
+| Licence | Applies to | Text file |
+| --- | --- | --- |
+| ManavPortfolio Proprietary | UI/UX case studies · Product design concepts · Design systems | [licences/LICENSE-ManavPortfolio-Proprietary.txt](licences/LICENSE-ManavPortfolio-Proprietary.txt) |
+| PolyForm Noncommercial | Personal websites · React applications | [licences/LICENSE-PolyForm-Noncommercial-1.0.0.txt](licences/LICENSE-PolyForm-Noncommercial-1.0.0.txt) |
+| CC BY-NC 4.0 | AI Agent Skills · Prompt collections | [licences/LICENSE-CC-BY-NC-4.0.txt](licences/LICENSE-CC-BY-NC-4.0.txt) |
+| CC BY-NC-ND 4.0 | Original illustrations | [licences/LICENSE-CC-BY-NC-ND-4.0.txt](licences/LICENSE-CC-BY-NC-ND-4.0.txt) |
+
+For licensing or collaboration enquiries, write to
+[contact@manavportfolio.in](mailto:contact@manavportfolio.in).
