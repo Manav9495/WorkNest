@@ -132,7 +132,7 @@ Files: `index.html` · `space-detail.html` · `coworking.html` · `clinic.html` 
 ## Licences
 
 This repository is **mixed-license and source-available** - it is not open source.
-The root [`LICENSE`](LICENSE) is the primary project licence (PolyForm Noncommercial 1.0.0); other Manav
+The root [`LICENSE`](LICENSE) is the primary project licence (ManavPortfolio Proprietary); other Manav
 Portfolio licences apply only to the content types described below, and
 third-party material always keeps its original licence.
 
